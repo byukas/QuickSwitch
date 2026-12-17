@@ -1,0 +1,10 @@
+*.res.o
+integration.exe
+browse-test.exe
+flow/out/
+flow/test-*/
+*.bak
+QuickSwitch*.exe
+Flow.Launcher.Plugin.QuickSwitch-*.zip
+/dist/
+QuickSwitch.ini

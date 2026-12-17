@@ -1,0 +1,14 @@
+{
+  "ID": "e4f20d7d-8ff9-40c2-b159-6dca968afa2e",
+  "ActionKeyword": "qs",
+  "Name": "Quick Switch",
+  "Description": "Jump to the active Total Commander or File Explorer folder when you return to a Windows file dialog or press Ctrl+G.",
+  "Author": "byukas",
+  "Version": "1.3.0",
+  "Language": "csharp",
+  "Website": "https://github.com/byukas/QuickSwitch",
+  "ExecuteFileName": "Flow.Launcher.Plugin.QuickSwitch.dll",
+  "IcoPath": "switch.ico",
+  "MinimumAppVersion": "2.1.4"
+}
+
