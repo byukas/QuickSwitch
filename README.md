@@ -38,6 +38,8 @@ Use the plugin ZIP in the table above. GitHub's **Source code** archives are for
 
 ### Flow commands
 
+<img width="682" height="362" alt="image" src="https://github.com/user-attachments/assets/86c4aea6-9b5b-4c6b-85c1-66e24e8a22a0" />
+
 Type a command in Flow Launcher and select the result. The plugin remembers your preferred mode across restarts.
 
 | Command | Action |
